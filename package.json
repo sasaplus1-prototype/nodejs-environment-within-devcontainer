@@ -1,0 +1,6 @@
+{
+  "devDependencies": {
+    "@devcontainers/cli": "^0.80.0"
+  },
+  "private": true
+}

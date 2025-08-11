@@ -1,0 +1,16 @@
+{
+  "name": "node.js environment",
+  "build": {
+    "dockerfile": "../Dockerfile",
+    "context": ".."
+  },
+  "forwardPorts": [
+    4000,
+    9229
+  ],
+  "postStartCommand": "node ./index.mjs",
+  "runArgs": [
+    "-p", "4000:4000",
+    "-p", "9229:9229"
+  ]
+}
